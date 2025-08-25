@@ -1,0 +1,5 @@
+{
+  "name": "VEO Prompt Architect",
+  "description": "An advanced prompt generator for VEO text-to-video models. Craft detailed scenes by defining characters, dialogues, and camera settings to generate structured prompts in multiple formats.",
+  "requestFramePermissions": []
+}
